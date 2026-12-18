@@ -153,6 +153,7 @@ cc_prebuilt_library_shared {
 
 android_app_import {
     name: "MiuiCamera",
+    overrides: ["Aperture", "Camera2"],
     owner: "xiaomi",
     apk: "proprietary/system/priv-app/MiuiCamera/MiuiCamera.apk",
     certificate: "platform",
